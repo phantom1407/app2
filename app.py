@@ -8,7 +8,7 @@ from PIL import Image
 import base64
 
 st.title("El corazón delator")
-image = Image.open('gato_raton.png')
+image = Image.open('poe.jpeg')
 st.image(image, width=350)
 with st.sidebar:
     st.subheader("escribe, pega o selecciona el texto para escucharlo :)")
